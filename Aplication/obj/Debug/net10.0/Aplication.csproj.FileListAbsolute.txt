@@ -1,0 +1,30 @@
+/Applications/Ahmad/C#/DotNet/month2May/EF Core/Marketplace Api/Aplication/bin/Debug/net10.0/Aplication.deps.json
+/Applications/Ahmad/C#/DotNet/month2May/EF Core/Marketplace Api/Aplication/bin/Debug/net10.0/Aplication.dll
+/Applications/Ahmad/C#/DotNet/month2May/EF Core/Marketplace Api/Aplication/bin/Debug/net10.0/Aplication.pdb
+/Applications/Ahmad/C#/DotNet/month2May/EF Core/Marketplace Api/Aplication/obj/Debug/net10.0/Aplication.GeneratedMSBuildEditorConfig.editorconfig
+/Applications/Ahmad/C#/DotNet/month2May/EF Core/Marketplace Api/Aplication/obj/Debug/net10.0/Aplication.AssemblyInfoInputs.cache
+/Applications/Ahmad/C#/DotNet/month2May/EF Core/Marketplace Api/Aplication/obj/Debug/net10.0/Aplication.AssemblyInfo.cs
+/Applications/Ahmad/C#/DotNet/month2May/EF Core/Marketplace Api/Aplication/obj/Debug/net10.0/Aplication.csproj.CoreCompileInputs.cache
+/Applications/Ahmad/C#/DotNet/month2May/EF Core/Marketplace Api/Aplication/obj/Debug/net10.0/Aplication.dll
+/Applications/Ahmad/C#/DotNet/month2May/EF Core/Marketplace Api/Aplication/obj/Debug/net10.0/refint/Aplication.dll
+/Applications/Ahmad/C#/DotNet/month2May/EF Core/Marketplace Api/Aplication/obj/Debug/net10.0/Aplication.pdb
+/Applications/Ahmad/C#/DotNet/month2May/EF Core/Marketplace Api/Aplication/obj/Debug/net10.0/ref/Aplication.dll
+/Applications/Ahmad/C#/DotNet/month2May/EF Core/Marketplace Api/Aplication/bin/Debug/net10.0/Domain.dll
+/Applications/Ahmad/C#/DotNet/month2May/EF Core/Marketplace Api/Aplication/bin/Debug/net10.0/Domain.pdb
+/Applications/Ahmad/C#/DotNet/month2May/EF Core/Marketplace Api/Aplication/obj/Debug/net10.0/Aplication.csproj.AssemblyReference.cache
+/Applications/Ahmad/C#/DotNet/month2May/EF Core/Marketplace Api/Aplication/obj/Debug/net10.0/Aplication.csproj.Up2Date
+C:\Users\Dell\Desktop\Marketplace Api\Aplication\bin\Debug\net10.0\Aplication.deps.json
+C:\Users\Dell\Desktop\Marketplace Api\Aplication\bin\Debug\net10.0\Aplication.dll
+C:\Users\Dell\Desktop\Marketplace Api\Aplication\bin\Debug\net10.0\Aplication.pdb
+C:\Users\Dell\Desktop\Marketplace Api\Aplication\bin\Debug\net10.0\Domain.dll
+C:\Users\Dell\Desktop\Marketplace Api\Aplication\bin\Debug\net10.0\Domain.pdb
+C:\Users\Dell\Desktop\Marketplace Api\Aplication\obj\Debug\net10.0\Aplication.csproj.AssemblyReference.cache
+C:\Users\Dell\Desktop\Marketplace Api\Aplication\obj\Debug\net10.0\Aplication.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dell\Desktop\Marketplace Api\Aplication\obj\Debug\net10.0\Aplication.AssemblyInfoInputs.cache
+C:\Users\Dell\Desktop\Marketplace Api\Aplication\obj\Debug\net10.0\Aplication.AssemblyInfo.cs
+C:\Users\Dell\Desktop\Marketplace Api\Aplication\obj\Debug\net10.0\Aplication.csproj.CoreCompileInputs.cache
+C:\Users\Dell\Desktop\Marketplace Api\Aplication\obj\Debug\net10.0\Aplication.csproj.Up2Date
+C:\Users\Dell\Desktop\Marketplace Api\Aplication\obj\Debug\net10.0\Aplication.dll
+C:\Users\Dell\Desktop\Marketplace Api\Aplication\obj\Debug\net10.0\refint\Aplication.dll
+C:\Users\Dell\Desktop\Marketplace Api\Aplication\obj\Debug\net10.0\Aplication.pdb
+C:\Users\Dell\Desktop\Marketplace Api\Aplication\obj\Debug\net10.0\ref\Aplication.dll
